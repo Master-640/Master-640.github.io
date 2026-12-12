@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T01:46:02Z",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:44:28Z",
   "source": "腾讯行情 qt.gtimg.cn",
   "indices": [
     {
       "code": "sh000001",
       "name": "上证指数",
       "market": "cn",
-      "value": 3609.63,
+      "value": 3629.1,
       "prev_close": 3652.71,
-      "change": -43.08,
-      "pct": -1.18,
-      "quoted_at": "20261211094600"
+      "change": -23.61,
+      "pct": -0.65,
+      "quoted_at": "20261211161427"
     },
     {
       "code": "sz399001",
       "name": "深证成指",
       "market": "cn",
-      "value": 10562.03,
+      "value": 10684.36,
       "prev_close": 10795.1,
-      "change": -233.07,
-      "pct": -2.16,
-      "quoted_at": "20261211094557"
+      "change": -110.74,
+      "pct": -1.03,
+      "quoted_at": "20261211161412"
     },
     {
       "code": "sz399006",
       "name": "创业板指",
       "market": "cn",
-      "value": 2268.97,
+      "value": 2316.96,
       "prev_close": 2339.31,
-      "change": -70.34,
-      "pct": -3.01,
-      "quoted_at": "20261211094557"
+      "change": -22.35,
+      "pct": -0.96,
+      "quoted_at": "20261211161427"
     },
     {
       "code": "usINX",
       "name": "标普500",
       "market": "us",
-      "value": 7046.57,
-      "prev_close": 7258.07,
-      "change": -211.5,
-      "pct": -2.91,
-      "quoted_at": "2026-12-10 16:26:47"
+      "value": 7066.17,
+      "prev_close": 7046.57,
+      "change": 19.6,
+      "pct": 0.28,
+      "quoted_at": "2026-12-11 16:39:52"
     },
     {
       "code": "usIXIC",
       "name": "纳斯达克",
       "market": "us",
-      "value": 23334.34,
-      "prev_close": 24063.38,
-      "change": -729.04,
-      "pct": -3.03,
-      "quoted_at": "2026-12-10 17:15:59"
+      "value": 23587.96,
+      "prev_close": 23334.34,
+      "change": 253.62,
+      "pct": 1.09,
+      "quoted_at": "2026-12-11 17:15:59"
     },
     {
       "code": "usDJI",
       "name": "道琼斯",
       "market": "us",
-      "value": 49148.59,
-      "prev_close": 50735.17,
-      "change": -1586.58,
-      "pct": -3.13,
-      "quoted_at": "2026-12-10 16:31:14"
+      "value": 48993.88,
+      "prev_close": 49148.59,
+      "change": -154.71,
+      "pct": -0.31,
+      "quoted_at": "2026-12-11 16:40:01"
     }
   ]
 }
