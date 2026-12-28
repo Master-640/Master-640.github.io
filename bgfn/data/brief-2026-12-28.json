@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T19:17:48Z",
+  "source": "腾讯行情 qt.gtimg.cn",
+  "indices": [
+    {
+      "code": "sh000001",
+      "name": "上证指数",
+      "market": "cn",
+      "value": 3553.67,
+      "prev_close": 3557.74,
+      "change": -4.07,
+      "pct": -0.11,
+      "quoted_at": "20261228161427"
+    },
+    {
+      "code": "sz399001",
+      "name": "深证成指",
+      "market": "cn",
+      "value": 10274.88,
+      "prev_close": 10310.05,
+      "change": -35.17,
+      "pct": -0.34,
+      "quoted_at": "20261228161433"
+    },
+    {
+      "code": "sz399006",
+      "name": "创业板指",
+      "market": "cn",
+      "value": 2194.4,
+      "prev_close": 2189.33,
+      "change": 5.07,
+      "pct": 0.23,
+      "quoted_at": "20261228161448"
+    },
+    {
+      "code": "usINX",
+      "name": "标普500",
+      "market": "us",
+      "value": 7416.07,
+      "prev_close": 7430.93,
+      "change": -14.86,
+      "pct": -0.2,
+      "quoted_at": "2026-12-28 14:17:40"
+    },
+    {
+      "code": "usIXIC",
+      "name": "纳斯达克",
+      "market": "us",
+      "value": 25067.55,
+      "prev_close": 25187.15,
+      "change": -119.6,
+      "pct": -0.47,
+      "quoted_at": "2026-12-28 14:17:41"
+    },
+    {
+      "code": "usDJI",
+      "name": "道琼斯",
+      "market": "us",
+      "value": 50516.65,
+      "prev_close": 50539.15,
+      "change": -22.5,
+      "pct": -0.04,
+      "quoted_at": "2026-12-28 14:17:41"
+    }
+  ]
+}
