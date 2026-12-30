@@ -1,67 +1,67 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T16:41:07Z",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T16:21:03Z",
   "source": "腾讯行情 qt.gtimg.cn",
   "indices": [
     {
       "code": "sh000001",
       "name": "上证指数",
       "market": "cn",
-      "value": 3562.5,
-      "prev_close": 3553.67,
-      "change": 8.83,
-      "pct": 0.25,
-      "quoted_at": "20261229161427"
+      "value": 3583.57,
+      "prev_close": 3562.5,
+      "change": 21.07,
+      "pct": 0.59,
+      "quoted_at": "20261230161427"
     },
     {
       "code": "sz399001",
       "name": "深证成指",
       "market": "cn",
-      "value": 10317.81,
-      "prev_close": 10274.88,
-      "change": 42.93,
-      "pct": 0.42,
-      "quoted_at": "20261229161421"
+      "value": 10324.18,
+      "prev_close": 10317.81,
+      "change": 6.37,
+      "pct": 0.06,
+      "quoted_at": "20261230161409"
     },
     {
       "code": "sz399006",
       "name": "创业板指",
       "market": "cn",
-      "value": 2199.48,
-      "prev_close": 2194.4,
-      "change": 5.08,
-      "pct": 0.23,
-      "quoted_at": "20261229161436"
+      "value": 2195.34,
+      "prev_close": 2199.48,
+      "change": -4.14,
+      "pct": -0.19,
+      "quoted_at": "20261230161424"
     },
     {
       "code": "usINX",
       "name": "标普500",
       "market": "us",
-      "value": 7395.98,
-      "prev_close": 7418.97,
-      "change": -22.99,
-      "pct": -0.31,
-      "quoted_at": "2026-12-29 11:41:00"
+      "value": 7356.78,
+      "prev_close": 7393.4,
+      "change": -36.62,
+      "pct": -0.5,
+      "quoted_at": "2026-12-30 11:20:40"
     },
     {
       "code": "usIXIC",
       "name": "纳斯达克",
       "market": "us",
-      "value": 25018.52,
-      "prev_close": 25090.63,
-      "change": -72.11,
-      "pct": -0.29,
-      "quoted_at": "2026-12-29 11:41:00"
+      "value": 24788.71,
+      "prev_close": 24936.33,
+      "change": -147.62,
+      "pct": -0.59,
+      "quoted_at": "2026-12-30 11:20:40"
     },
     {
       "code": "usDJI",
       "name": "道琼斯",
       "market": "us",
-      "value": 50411.3,
-      "prev_close": 50481.92,
-      "change": -70.62,
-      "pct": -0.14,
-      "quoted_at": "2026-12-29 11:41:00"
+      "value": 50173.64,
+      "prev_close": 50455.94,
+      "change": -282.3,
+      "pct": -0.56,
+      "quoted_at": "2026-12-30 11:20:40"
     }
   ]
 }
